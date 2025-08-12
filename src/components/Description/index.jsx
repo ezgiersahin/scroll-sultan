@@ -8,7 +8,6 @@ const phrases = [
     "İşte Sultan Enstrüman,tam da bu anların peşinde usta ellerde şekillenen bir tutkunun adıdır",
     " Türkiye’nin kalbinde, her bir ağacın damarında saklı melodiyi hisseden ustalarımız",
     "yalnızca bir enstrüman değil, bir ömür boyu eşlik edecek en yakın arkadaşlarınızı üretir. ",
-    // BU SATIR GÜNCELLENDİ
     <>Bu yolculuğun kaptanı ise, ud dünyasının yaşayan efsanesi <em style={{ fontWeight: 'bold', color: '#f0c36b' }}>Yıldırım Palabıyık</em>.</>,
     "Onun rehberliğinde, her yıl dünyanın dört bir yanından özenle seçilen en kaliteli ağaçlar, nefes kesici tasarımlara dönüşür."
   ];

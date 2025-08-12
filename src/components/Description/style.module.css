@@ -1,0 +1,17 @@
+.description {
+    position: relative;
+    font-family: 'Bad Script', serif;
+    font-weight: 100;
+    font-style: italic;
+    color: white;
+    line-height: 1.7;
+    font-size: 2.4vw;
+    text-transform: none;
+    margin-top: 50vw;
+    margin-left: 10vw;
+}
+
+.description p {
+    margin: 0;
+    position: relative;
+}
